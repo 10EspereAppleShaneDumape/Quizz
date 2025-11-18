@@ -1,0 +1,213 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\Desktop\\QuizSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE2AEBA-41EA-4B9A-9EE4-390304A264A4}|QuizSystem\\QuizSystem.vbproj|c:\\users\\user\\desktop\\quizsystem\\quizsystem\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5CE2AEBA-41EA-4B9A-9EE4-390304A264A4}|QuizSystem\\QuizSystem.vbproj|solutionrelative:quizsystem\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE2AEBA-41EA-4B9A-9EE4-390304A264A4}|QuizSystem\\QuizSystem.vbproj|C:\\Users\\USER\\Desktop\\QuizSystem\\quizsystem\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{5CE2AEBA-41EA-4B9A-9EE4-390304A264A4}|QuizSystem\\QuizSystem.vbproj|solutionrelative:quizsystem\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE2AEBA-41EA-4B9A-9EE4-390304A264A4}|QuizSystem\\QuizSystem.vbproj|C:\\Users\\USER\\Desktop\\QuizSystem\\quizsystem\\registrationform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5CE2AEBA-41EA-4B9A-9EE4-390304A264A4}|QuizSystem\\QuizSystem.vbproj|solutionrelative:quizsystem\\registrationform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE2AEBA-41EA-4B9A-9EE4-390304A264A4}|QuizSystem\\QuizSystem.vbproj|C:\\Users\\USER\\Desktop\\QuizSystem\\quizsystem\\registrationform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{5CE2AEBA-41EA-4B9A-9EE4-390304A264A4}|QuizSystem\\QuizSystem.vbproj|solutionrelative:quizsystem\\registrationform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE2AEBA-41EA-4B9A-9EE4-390304A264A4}|QuizSystem\\QuizSystem.vbproj|C:\\Users\\USER\\Desktop\\QuizSystem\\quizsystem\\models.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5CE2AEBA-41EA-4B9A-9EE4-390304A264A4}|QuizSystem\\QuizSystem.vbproj|solutionrelative:quizsystem\\models.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE2AEBA-41EA-4B9A-9EE4-390304A264A4}|QuizSystem\\QuizSystem.vbproj|C:\\Users\\USER\\Desktop\\QuizSystem\\quizsystem\\quiz.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{5CE2AEBA-41EA-4B9A-9EE4-390304A264A4}|QuizSystem\\QuizSystem.vbproj|solutionrelative:quizsystem\\quiz.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE2AEBA-41EA-4B9A-9EE4-390304A264A4}|QuizSystem\\QuizSystem.vbproj|C:\\Users\\USER\\Desktop\\QuizSystem\\quizsystem\\loginform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{5CE2AEBA-41EA-4B9A-9EE4-390304A264A4}|QuizSystem\\QuizSystem.vbproj|solutionrelative:quizsystem\\loginform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE2AEBA-41EA-4B9A-9EE4-390304A264A4}|QuizSystem\\QuizSystem.vbproj|C:\\Users\\USER\\Desktop\\QuizSystem\\quizsystem\\loginform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5CE2AEBA-41EA-4B9A-9EE4-390304A264A4}|QuizSystem\\QuizSystem.vbproj|solutionrelative:quizsystem\\loginform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE2AEBA-41EA-4B9A-9EE4-390304A264A4}|QuizSystem\\QuizSystem.vbproj|C:\\Users\\USER\\Desktop\\QuizSystem\\quizsystem\\quiz.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5CE2AEBA-41EA-4B9A-9EE4-390304A264A4}|QuizSystem\\QuizSystem.vbproj|solutionrelative:quizsystem\\quiz.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE2AEBA-41EA-4B9A-9EE4-390304A264A4}|QuizSystem\\QuizSystem.vbproj|C:\\Users\\USER\\Desktop\\QuizSystem\\quizsystem\\usermanager.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5CE2AEBA-41EA-4B9A-9EE4-390304A264A4}|QuizSystem\\QuizSystem.vbproj|solutionrelative:quizsystem\\usermanager.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE2AEBA-41EA-4B9A-9EE4-390304A264A4}|QuizSystem\\QuizSystem.vbproj|C:\\Users\\USER\\Desktop\\QuizSystem\\quizsystem\\user.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5CE2AEBA-41EA-4B9A-9EE4-390304A264A4}|QuizSystem\\QuizSystem.vbproj|solutionrelative:quizsystem\\user.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE2AEBA-41EA-4B9A-9EE4-390304A264A4}|QuizSystem\\QuizSystem.vbproj|C:\\Users\\USER\\Desktop\\QuizSystem\\quizsystem\\my project\\application.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5CE2AEBA-41EA-4B9A-9EE4-390304A264A4}|QuizSystem\\QuizSystem.vbproj|solutionrelative:quizsystem\\my project\\application.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\QuizSystem\\QuizSystem\\Form1.vb",
+              "RelativeDocumentMoniker": "QuizSystem\\Form1.vb",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\QuizSystem\\QuizSystem\\Form1.vb",
+              "RelativeToolTip": "QuizSystem\\Form1.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA6wAcAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-15T14:54:16.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RegistrationForm.vb",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\QuizSystem\\QuizSystem\\RegistrationForm.vb",
+              "RelativeDocumentMoniker": "QuizSystem\\RegistrationForm.vb",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\QuizSystem\\QuizSystem\\RegistrationForm.vb",
+              "RelativeToolTip": "QuizSystem\\RegistrationForm.vb",
+              "ViewState": "AgIAACkAAAAAAAAAAAAswD8AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-14T15:14:06.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoginForm.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\QuizSystem\\QuizSystem\\LoginForm.vb",
+              "RelativeDocumentMoniker": "QuizSystem\\LoginForm.vb",
+              "ToolTip": "C:\\Users\\GALAGAR\\OneDrive\\Desktop\\c#\\QuizSystem\\QuizSystem\\LoginForm.vb [Design]",
+              "RelativeToolTip": "..\\..\\..\\GALAGAR\\OneDrive\\Desktop\\c#\\QuizSystem\\QuizSystem\\LoginForm.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-14T14:25:30.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\QuizSystem\\QuizSystem\\Form1.vb",
+              "RelativeDocumentMoniker": "QuizSystem\\Form1.vb",
+              "ToolTip": "C:\\Users\\GALAGAR\\OneDrive\\Desktop\\c#\\QuizSystem\\QuizSystem\\Form1.vb [Design]",
+              "RelativeToolTip": "..\\..\\..\\GALAGAR\\OneDrive\\Desktop\\c#\\QuizSystem\\QuizSystem\\Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-15T13:49:03.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RegistrationForm.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\QuizSystem\\QuizSystem\\RegistrationForm.vb",
+              "RelativeDocumentMoniker": "QuizSystem\\RegistrationForm.vb",
+              "ToolTip": "C:\\Users\\GALAGAR\\OneDrive\\Desktop\\c#\\QuizSystem\\QuizSystem\\RegistrationForm.vb [Design]",
+              "RelativeToolTip": "..\\..\\..\\GALAGAR\\OneDrive\\Desktop\\c#\\QuizSystem\\QuizSystem\\RegistrationForm.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-14T13:35:14.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Models.vb",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\QuizSystem\\QuizSystem\\Models.vb",
+              "RelativeDocumentMoniker": "QuizSystem\\Models.vb",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\QuizSystem\\QuizSystem\\Models.vb",
+              "RelativeToolTip": "QuizSystem\\Models.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-14T15:09:32.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Quiz.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\QuizSystem\\QuizSystem\\Quiz.vb",
+              "RelativeDocumentMoniker": "QuizSystem\\Quiz.vb",
+              "ToolTip": "C:\\Users\\GALAGAR\\OneDrive\\Desktop\\c#\\QuizSystem\\QuizSystem\\Quiz.vb [Design]",
+              "RelativeToolTip": "..\\..\\..\\GALAGAR\\OneDrive\\Desktop\\c#\\QuizSystem\\QuizSystem\\Quiz.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-15T13:34:13.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginForm.vb",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\QuizSystem\\QuizSystem\\LoginForm.vb",
+              "RelativeDocumentMoniker": "QuizSystem\\LoginForm.vb",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\QuizSystem\\QuizSystem\\LoginForm.vb",
+              "RelativeToolTip": "QuizSystem\\LoginForm.vb",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAgwBUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-14T15:23:58.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Quiz.vb",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\QuizSystem\\QuizSystem\\Quiz.vb",
+              "RelativeDocumentMoniker": "QuizSystem\\Quiz.vb",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\QuizSystem\\QuizSystem\\Quiz.vb",
+              "RelativeToolTip": "QuizSystem\\Quiz.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-15T14:02:39.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserManager.vb",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\QuizSystem\\QuizSystem\\UserManager.vb",
+              "RelativeDocumentMoniker": "QuizSystem\\UserManager.vb",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\QuizSystem\\QuizSystem\\UserManager.vb",
+              "RelativeToolTip": "QuizSystem\\UserManager.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-14T16:03:50.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "User.vb",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\QuizSystem\\QuizSystem\\User.vb",
+              "RelativeDocumentMoniker": "QuizSystem\\User.vb",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\QuizSystem\\QuizSystem\\User.vb",
+              "RelativeToolTip": "QuizSystem\\User.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-14T16:04:43.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Application.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\QuizSystem\\QuizSystem\\My Project\\Application.Designer.vb",
+              "RelativeDocumentMoniker": "QuizSystem\\My Project\\Application.Designer.vb",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\QuizSystem\\QuizSystem\\My Project\\Application.Designer.vb",
+              "RelativeToolTip": "QuizSystem\\My Project\\Application.Designer.vb",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-14T15:36:29.093Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

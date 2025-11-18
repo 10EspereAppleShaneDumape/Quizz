@@ -1,0 +1,16 @@
+C:\Users\GALAGAR\OneDrive\Desktop\c#\QuizSystem\QuizSystem\obj\Debug\QuizSystem.vbproj.AssemblyReference.cache
+C:\Users\GALAGAR\OneDrive\Desktop\c#\QuizSystem\QuizSystem\obj\Debug\QuizSystem.LoginForm.resources
+C:\Users\GALAGAR\OneDrive\Desktop\c#\QuizSystem\QuizSystem\obj\Debug\QuizSystem.Resources.resources
+C:\Users\GALAGAR\OneDrive\Desktop\c#\QuizSystem\QuizSystem\obj\Debug\QuizSystem.RegistrationForm.resources
+C:\Users\GALAGAR\OneDrive\Desktop\c#\QuizSystem\QuizSystem\obj\Debug\QuizSystem.vbproj.GenerateResource.cache
+C:\Users\GALAGAR\OneDrive\Desktop\c#\QuizSystem\QuizSystem\obj\Debug\QuizSystem.vbproj.CoreCompileInputs.cache
+C:\Users\GALAGAR\OneDrive\Desktop\c#\QuizSystem\QuizSystem\bin\Debug\QuizSystem.exe.config
+C:\Users\GALAGAR\OneDrive\Desktop\c#\QuizSystem\QuizSystem\bin\Debug\QuizSystem.exe
+C:\Users\GALAGAR\OneDrive\Desktop\c#\QuizSystem\QuizSystem\bin\Debug\QuizSystem.pdb
+C:\Users\GALAGAR\OneDrive\Desktop\c#\QuizSystem\QuizSystem\bin\Debug\QuizSystem.xml
+C:\Users\GALAGAR\OneDrive\Desktop\c#\QuizSystem\QuizSystem\obj\Debug\QuizSystem.exe
+C:\Users\GALAGAR\OneDrive\Desktop\c#\QuizSystem\QuizSystem\obj\Debug\QuizSystem.xml
+C:\Users\GALAGAR\OneDrive\Desktop\c#\QuizSystem\QuizSystem\obj\Debug\QuizSystem.pdb
+C:\Users\GALAGAR\OneDrive\Desktop\c#\QuizSystem\QuizSystem\obj\Debug\QuizSystem.exe.config
+C:\Users\GALAGAR\OneDrive\Desktop\c#\QuizSystem\QuizSystem\obj\Debug\QuizSystem.frmQuiz.resources
+C:\Users\GALAGAR\OneDrive\Desktop\c#\QuizSystem\QuizSystem\obj\Debug\QuizSystem.Form1.resources
